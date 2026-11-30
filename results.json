@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29 11:44",
-  "summary": "直近90日間の公開情報から12件を抽出。肯定12件、中立0件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-11-30 12:01",
+  "summary": "直近90日間の公開情報から11件を抽出。肯定11件、中立0件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -85,16 +85,6 @@
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
       "query": "東京地方協力本部"
-    },
-    {
-      "title": "自衛隊東京地本が紹介したネクタイを爆速で結ぶ時短テクに反響 (2026年10月26日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNmNBTndYTXlJMjdtZVM4QVZFUVN3ak5NaXJXMVlRX1duYmIxTm5tc3I1eEk5OVlmSGJzRElnUDFib0JiWEgxeG03U1k3RjU4cHNHTmI1V0NidHROZEE?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNmNBTndYTXlJMjdtZVM4QVZFUVN3ak5NaXJXMVlRX1duYmIxTm5tc3I1eEk5OVlmSGJzRElnUDFib0JiWEgxeG03U1k3RjU4cHNHTmI1V0NidHROZEE?oc=5\" target=\"_blank\">自衛隊東京地本が紹介したネクタイを爆速で結ぶ時短テクに反響 (2026年10月26日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-10-26 16:00",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（紹介）を含むため",
-      "query": "東京地本 自衛隊"
     },
     {
       "title": "海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も - フネコ - Funeco",

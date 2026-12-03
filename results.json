@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 02:07",
-  "summary": "直近90日間の公開情報から13件を抽出。肯定13件、中立0件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-04 06:15",
+  "summary": "直近90日間の公開情報から15件を抽出。肯定15件、中立0件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -142,6 +142,26 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNak9wRG0tcG01T0gyUXFyajg2Z0x2SnZXLWcyQ3BiMjN4dTlaMnQxaElsR1FGRWdzQi0wR3pHVGdYcEJmS3daV0laSXVycDJoMkNTQWNFel9vOVVwejcyaDFXLXJrejJNVnB5QzNwYzBrdi1HLTk0OGo1ZTMyN2p2ektTOF81LUh6YzdhNDl5aDVydw?oc=5\" target=\"_blank\">海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
       "source": "GoogleニュースRSS",
       "date": "2026-12-02 02:44",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "海自 横須賀基地で1月15日に「潜水艦見学ツアー」開催 自衛隊東京地本 立川出張所が18〜32歳を対象に募集 体験喫食も - フネコ - Funeco",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14LWlvNkpCWE1WUVRaaUhmT2l1bzA4a2lUWmtLY25YQzRXd0NDYmNIMnFHRlFxcmtfSzZFY0x6NlYxeE1rWlBkTDRR?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE14LWlvNkpCWE1WUVRaaUhmT2l1bzA4a2lUWmtLY25YQzRXd0NDYmNIMnFHRlFxcmtfSzZFY0x6NlYxeE1rWlBkTDRR?oc=5\" target=\"_blank\">海自 横須賀基地で1月15日に「潜水艦見学ツアー」開催 自衛隊東京地本 立川出張所が18〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フネコ - Funeco</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-03 08:39",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（開催、募集、見学）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5\" target=\"_blank\">令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-04 01:56",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
       "query": "東京地方協力本部"

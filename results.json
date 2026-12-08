@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 11:56",
+  "updated": "2026-12-08 16:20",
   "summary": "直近90日間の公開情報から13件を抽出。肯定13件、中立0件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
@@ -24,6 +24,16 @@
       "date": "2026-09-26 16:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "陸上自衛隊 習志野駐屯地 第1空挺団見学ツアー 江東出張所｜2026年9月29日(火) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYzZ4LU1xcGxYWFJEaXdvUXNMd2N6anBDQi1DZmV0N1dsMm5kM184S2JfYlItVV9NVDZkU0wtd3lQNkpRYWcyUU1GYzdPN2FkOFVNV2NkMURzQ2pTVTZGR3QzS2l4Z1JOdDVZa1NqR2xUaEV1THJleGdEb1hwdlF2TFZUSWktNVhZY2w2ZW9Paw?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYzZ4LU1xcGxYWFJEaXdvUXNMd2N6anBDQi1DZmV0N1dsMm5kM184S2JfYlItVV9NVDZkU0wtd3lQNkpRYWcyUU1GYzdPN2FkOFVNV2NkMURzQ2pTVTZGR3QzS2l4Z1JOdDVZa1NqR2xUaEV1THJleGdEb1hwdlF2TFZUSWktNVhZY2w2ZW9Paw?oc=5\" target=\"_blank\">陸上自衛隊 習志野駐屯地 第1空挺団見学ツアー 江東出張所｜2026年9月29日(火)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-09-29 16:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
       "query": "東京地方協力本部"
     },
     {
@@ -127,23 +137,13 @@
       "query": "東京地方協力本部"
     },
     {
-      "title": "令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金) - 陸自調査団",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5\" target=\"_blank\">令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "title": "総合政策学部准教授 籠谷公司が自衛隊東京地方協力本部長から感謝状を受贈 | - 中央大学",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORUNPOXBCS1pCTGNtU2lYYVlYc285MS03eHFCRjZLbEJ0SzM4MlpoTHZZMHFzaDJaWkVTcDhCNVpRdDlQQjAwVGVTZlJwRVZSYjlfZ1JrblBXdlZSSWdPRUl6MnNtemQyVWVpQ3FkdGxRbGFqY1AzenBVVkhULV9RNnJFakc?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxORUNPOXBCS1pCTGNtU2lYYVlYc285MS03eHFCRjZLbEJ0SzM4MlpoTHZZMHFzaDJaWkVTcDhCNVpRdDlQQjAwVGVTZlJwRVZSYjlfZ1JrblBXdlZSSWdPRUl6MnNtemQyVWVpQ3FkdGxRbGFqY1AzenBVVkhULV9RNnJFakc?oc=5\" target=\"_blank\">総合政策学部准教授 籠谷公司が自衛隊東京地方協力本部長から感謝状を受贈 |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央大学</font>",
       "source": "GoogleニュースRSS",
-      "date": "2026-12-04 01:56",
+      "date": "2026-12-07 17:27",
       "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
-      "query": "東京地方協力本部"
-    },
-    {
-      "title": "東京タワーに自衛隊登場 初コラボで多彩な体験｜東京地本 - 防衛日報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfR2NtZzE1N1JKbmNIenJRNkFOd09qd2dYc21TYWdWYjJCUFdOMTNQTnc4QzVjU1ptT0VVOGxyMGdwYmtFZXdQbmR4RFZIVXJIR3FNOUxYRVBRdw?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfR2NtZzE1N1JKbmNIenJRNkFOd09qd2dYc21TYWdWYjJCUFdOMTNQTnc4QzVjU1ptT0VVOGxyMGdwYmtFZXdQbmR4RFZIVXJIR3FNOUxYRVBRdw?oc=5\" target=\"_blank\">東京タワーに自衛隊登場 初コラボで多彩な体験｜東京地本</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">防衛日報デジタル</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-12-07 00:03",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（体験）を含むため",
+      "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 15:16",
+  "updated": "2026-12-10 19:04",
   "summary": "直近90日間の公開情報から13件を抽出。肯定13件、中立0件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
@@ -54,6 +54,16 @@
       "date": "2026-10-15 08:03",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（募集、見学、体験）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "ネクタイの〝爆速〟結び方(自衛隊東京地方協力本部のX@tokyo_pcoより) - 「ネクタイも結び方忘れてない？」自衛隊公式が〝爆速〟の方法を披露 ⇒ 見てみると……「すげぇぇぇぇぇ！！」 - 写真・画像(1/1) - 西日本新聞me",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zTGI3QWtNejZ2aWJHczllV1ZRcW40TGdHb1kwNjduZ1NfeVdtb083bnNEb290bDZfXzgtNDRHek5KYVg2R1JOSjNoaU9CRFhmRHRNdG4wVQ?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zTGI3QWtNejZ2aWJHczllV1ZRcW40TGdHb1kwNjduZ1NfeVdtb083bnNEb290bDZfXzgtNDRHek5KYVg2R1JOSjNoaU9CRFhmRHRNdG4wVQ?oc=5\" target=\"_blank\">ネクタイの〝爆速〟結び方(自衛隊東京地方協力本部のX@tokyo_pcoより) - 「ネクタイも結び方忘れてない？」自衛隊公式が〝爆速〟の方法を披露 ⇒ 見てみると……「すげぇぇぇぇぇ！！」 - 写真・画像(1/1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-10-17 16:36",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
     },
     {
@@ -114,16 +124,6 @@
       "date": "2026-12-02 02:44",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
-      "query": "東京地方協力本部"
-    },
-    {
-      "title": "海自 横須賀基地で1月15日に「潜水艦見学ツアー」開催 自衛隊東京地本 立川出張所が18〜32歳を対象に募集 体験喫食も - フネコ - Funeco",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14LWlvNkpCWE1WUVRaaUhmT2l1bzA4a2lUWmtLY25YQzRXd0NDYmNIMnFHRlFxcmtfSzZFY0x6NlYxeE1rWlBkTDRR?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE14LWlvNkpCWE1WUVRaaUhmT2l1bzA4a2lUWmtLY25YQzRXd0NDYmNIMnFHRlFxcmtfSzZFY0x6NlYxeE1rWlBkTDRR?oc=5\" target=\"_blank\">海自 横須賀基地で1月15日に「潜水艦見学ツアー」開催 自衛隊東京地本 立川出張所が18〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フネコ - Funeco</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-12-03 08:39",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（開催、募集、見学）を含むため",
       "query": "東京地方協力本部"
     },
     {

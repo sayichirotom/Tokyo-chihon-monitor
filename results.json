@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 19:04",
-  "summary": "直近90日間の公開情報から13件を抽出。肯定13件、中立0件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-11 20:15",
+  "summary": "直近90日間の公開情報から15件を抽出。肯定15件、中立0件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -117,11 +117,31 @@
       "query": "東京地方協力本部"
     },
     {
-      "title": "海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金) - 陸自調査団",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNak9wRG0tcG01T0gyUXFyajg2Z0x2SnZXLWcyQ3BiMjN4dTlaMnQxaElsR1FGRWdzQi0wR3pHVGdYcEJmS3daV0laSXVycDJoMkNTQWNFel9vOVVwejcyaDFXLXJrejJNVnB5QzNwYzBrdi1HLTk0OGo1ZTMyN2p2ektTOF81LUh6YzdhNDl5aDVydw?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNak9wRG0tcG01T0gyUXFyajg2Z0x2SnZXLWcyQ3BiMjN4dTlaMnQxaElsR1FGRWdzQi0wR3pHVGdYcEJmS3daV0laSXVycDJoMkNTQWNFel9vOVVwejcyaDFXLXJrejJNVnB5QzNwYzBrdi1HLTk0OGo1ZTMyN2p2ektTOF81LUh6YzdhNDl5aDVydw?oc=5\" target=\"_blank\">海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "title": "若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント - 朝雲デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5\" target=\"_blank\">若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝雲デジタル</font>",
       "source": "GoogleニュースRSS",
-      "date": "2026-12-02 02:44",
+      "date": "2026-11-26 17:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（募集、イベント、体験）を含むため",
+      "query": "自衛隊 東京 募集"
+    },
+    {
+      "title": "令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5\" target=\"_blank\">令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-04 01:56",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5\" target=\"_blank\">令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-05 17:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
       "query": "東京地方協力本部"

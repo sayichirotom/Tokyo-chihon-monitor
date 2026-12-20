@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 09:57",
-  "summary": "直近90日間の公開情報から16件を抽出。肯定15件、中立1件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-20 09:17",
+  "summary": "直近90日間の公開情報から15件を抽出。肯定14件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -127,16 +127,6 @@
       "query": "東京地方協力本部"
     },
     {
-      "title": "令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土) - 陸自調査団",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5\" target=\"_blank\">令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-12-05 17:00",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
-      "query": "東京地方協力本部"
-    },
-    {
       "title": "東京タワーに自衛隊登場 初コラボで多彩な体験｜東京地本 - 防衛日報デジタル",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfR2NtZzE1N1JKbmNIenJRNkFOd09qd2dYc21TYWdWYjJCUFdOMTNQTnc4QzVjU1ptT0VVOGxyMGdwYmtFZXdQbmR4RFZIVXJIR3FNOUxYRVBRdw?oc=5",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfR2NtZzE1N1JKbmNIenJRNkFOd09qd2dYc21TYWdWYjJCUFdOMTNQTnc4QzVjU1ptT0VVOGxyMGdwYmtFZXdQbmR4RFZIVXJIR3FNOUxYRVBRdw?oc=5\" target=\"_blank\">東京タワーに自衛隊登場 初コラボで多彩な体験｜東京地本</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">防衛日報デジタル</font>",
@@ -151,10 +141,10 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXI5RDJ3ZG9MbEtXWWxWN0tCbDFOVTdrSjdNMS1WOHVmeXRuWVZCTGpzUFUySWFmc1B4TnBob3BQVjRTdm1yQmRYUEE3UUU3dWEyNkE4U0gxZXRGSU5PRWRBcW5IeUNuTlpBcEVlT0xEVUJxRU9PejZLc0lyWU5aRE5uS1JYUERqcWlkSGFuQVo?oc=5",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXI5RDJ3ZG9MbEtXWWxWN0tCbDFOVTdrSjdNMS1WOHVmeXRuWVZCTGpzUFUySWFmc1B4TnBob3BQVjRTdm1yQmRYUEE3UUU3dWEyNkE4U0gxZXRGSU5PRWRBcW5IeUNuTlpBcEVlT0xEVUJxRU9PejZLc0lyWU5aRE5uS1JYUERqcWlkSGFuQVo?oc=5\" target=\"_blank\">航空自衛隊 百里基地見学ツアー（航空機見学･体験喫食等）新小岩募集案内所｜2026年12月14日(月)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
       "source": "GoogleニュースRSS",
-      "date": "2026-12-12 23:57",
+      "date": "2026-12-14 17:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（募集、見学、体験）を含むため",
-      "query": "東京地方協力本部"
+      "query": "自衛隊 東京 募集"
     },
     {
       "title": "自衛隊防災フェア2027 in しながわ水族館 大田出張所｜2027年1月24日(日) - 陸自調査団",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 09:50",
+  "updated": "2026-12-22 11:56",
   "summary": "直近90日間の公開情報から16件を抽出。肯定15件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
@@ -87,6 +87,16 @@
       "query": "東京地方協力本部"
     },
     {
+      "title": "海上自衛隊 潜水艦艦内見学＆体験喫食 in 横須賀基地 江東出張所｜2026年11月20日(金) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFlGQ0JpUWEtWFZiMy14ZGhHU1R5NjVyVGxONFdxd3hZS2hnZEVkNW4yOHNVdEJCV0RTOGtYQVBDZklwZGdOZVh4RV82OWtxaWtOUFdYelpXTV8zNmtCUzFSTzBGUjU4TmlacG1reDZfS21SWnlLN2t3Z3ZSQ0hpWW1wSExUWkV4TldjU1lR?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFlGQ0JpUWEtWFZiMy14ZGhHU1R5NjVyVGxONFdxd3hZS2hnZEVkNW4yOHNVdEJCV0RTOGtYQVBDZklwZGdOZVh4RV82OWtxaWtOUFdYelpXTV8zNmtCUzFSTzBGUjU4TmlacG1reDZfS21SWnlLN2t3Z3ZSQ0hpWW1wSExUWkV4TldjU1lR?oc=5\" target=\"_blank\">海上自衛隊 潜水艦艦内見学＆体験喫食 in 横須賀基地 江東出張所｜2026年11月20日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-11-20 17:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（見学、体験）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
       "title": "自衛隊東京地方協力本部創立70周年記念式典に列席しました - 選挙ドットコム",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uOWpWTHllbGtnNHRpdWpqVHdHMUFvXzFnZlNzVXJfNkZsVDUwdTVBUWdrT3V0aFZDZTNHZlh3c1Jsd0ZOZDVCUllXMmRMWDFVRHhaVjJYMVZRT3lyUlE?oc=5",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uOWpWTHllbGtnNHRpdWpqVHdHMUFvXzFnZlNzVXJfNkZsVDUwdTVBUWdrT3V0aFZDZTNHZlh3c1Jsd0ZOZDVCUllXMmRMWDFVRHhaVjJYMVZRT3lyUlE?oc=5\" target=\"_blank\">自衛隊東京地方協力本部創立70周年記念式典に列席しました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">選挙ドットコム</font>",
@@ -95,16 +105,6 @@
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
-    },
-    {
-      "title": "若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル - 朝雲デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5\" target=\"_blank\">若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝雲デジタル</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-11-26 17:00",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（募集、イベント、体験）を含むため",
-      "query": "自衛隊 東京 募集"
     },
     {
       "title": "海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金) - 陸自調査団",
@@ -124,7 +124,7 @@
       "date": "2026-12-03 17:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（開催、募集、見学）を含むため",
-      "query": "東京地本 自衛隊"
+      "query": "東京地方協力本部"
     },
     {
       "title": "令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金) - 陸自調査団",

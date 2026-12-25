@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 11:04",
-  "summary": "直近90日間の公開情報から16件を抽出。肯定15件、中立1件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-25 10:59",
+  "summary": "直近90日間の公開情報から17件を抽出。肯定16件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -67,9 +67,9 @@
       "query": "東京地方協力本部"
     },
     {
-      "title": "海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も - Funeco",
+      "title": "海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も - フネコ - Funeco",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5\" target=\"_blank\">海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Funeco</font>",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5\" target=\"_blank\">海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フネコ - Funeco</font>",
       "source": "GoogleニュースRSS",
       "date": "2026-11-03 17:00",
       "sentiment": "肯定",
@@ -132,6 +132,16 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkJYdGlkVXdKSkE0T1ZYcWZiNVhSYXpWUlQ4TmtxY3FqcDFLQ1BMeWlsLU5vN01nSlJhbHFvOGxreUpvNDBXNDl3VXBEV0lUbE53aGhaUHJHM2tkZjRTSkd5R2RyMVNzS1pSNUI2ckxhYWt0TG1GY09mTmppM0ZVUGRvWW5yTG16NDk0Z1F3?oc=5\" target=\"_blank\">令和9年 降下訓練始め（予行）見学ツアー 北地域事務所｜2027年1月8日(金)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
       "source": "GoogleニュースRSS",
       "date": "2026-12-04 01:56",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土) - 陸自調査団",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjNBWnI4UlJOejBleGNVaURVeUIxYTBDNDQyT3lhYjQ2MWZSTllrS2MyU3E3WEpZMWstVWlyNWY3dG95WG53eHNlcS15cVNIZ04yZXB2M3NhRFFHZ3VCRnRvTWxZcjZZZ3JDdEV2NGxXUFEwRmRmYnBQWnlQN3Y4c29VNENhQlp2WFZVTThmdHZKNEVE?oc=5\" target=\"_blank\">令和8年度 百里基地航空祭 事前予行訓練見学ツアー 江東出張所｜2026年12月5日(土)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-05 17:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（見学）を含むため",
       "query": "東京地方協力本部"

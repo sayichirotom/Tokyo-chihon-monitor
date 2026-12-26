@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 10:59",
-  "summary": "直近90日間の公開情報から17件を抽出。肯定16件、中立1件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-26 10:55",
+  "summary": "直近90日間の公開情報から19件を抽出。肯定18件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -16,16 +16,6 @@
     "color"
   ],
   "items": [
-    {
-      "title": "第13回 東京拘置所矯正展 自衛隊東京地方協力本部 広報展示ブース｜2026年9月26日(土) - 陸自調査団",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUhLSkZscGU2Qy1SOWh3T1BIZC1hdEROTndMMjNabkI0MTVBTnhqc3NvNFFTUWtBVUwtZEVuc2ZockFWay0tbTZNVXdZM0ZKVWxEdHJhb2pLQ21nR1lsX3pFY0tVNE9idXlZUWpWTThQekFpWmpMNHN3VnByeDFGWERuZk9ZaWlRMk9zX01n?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUhLSkZscGU2Qy1SOWh3T1BIZC1hdEROTndMMjNabkI0MTVBTnhqc3NvNFFTUWtBVUwtZEVuc2ZockFWay0tbTZNVXdZM0ZKVWxEdHJhb2pLQ21nR1lsX3pFY0tVNE9idXlZUWpWTThQekFpWmpMNHN3VnByeDFGWERuZk9ZaWlRMk9zX01n?oc=5\" target=\"_blank\">第13回 東京拘置所矯正展 自衛隊東京地方協力本部 広報展示ブース｜2026年9月26日(土)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-09-26 16:00",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
-      "query": "東京地方協力本部"
-    },
     {
       "title": "陸上自衛隊 習志野駐屯地 第1空挺団見学ツアー 江東出張所｜2026年9月29日(火) - 陸自調査団",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYzZ4LU1xcGxYWFJEaXdvUXNMd2N6anBDQi1DZmV0N1dsMm5kM184S2JfYlItVV9NVDZkU0wtd3lQNkpRYWcyUU1GYzdPN2FkOFVNV2NkMURzQ2pTVTZGR3QzS2l4Z1JOdDVZa1NqR2xUaEV1THJleGdEb1hwdlF2TFZUSWktNVhZY2w2ZW9Paw?oc=5",
@@ -67,6 +57,16 @@
       "query": "東京地方協力本部"
     },
     {
+      "title": "海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も - Funeco",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5\" target=\"_blank\">海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Funeco</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-11-03 17:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（開催、募集、見学）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
       "title": "海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も - フネコ - Funeco",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RYW9ZUDFmX3lWQUllc09TVzZtSWtWejlyU3BnTVJ1T253aHNxRW1hcWFNcXgxUWN4b21HZE5iMko1U3VZT0RURVln?oc=5\" target=\"_blank\">海自 横須賀基地で11月20日に潜水艦の艦内見学会開催 自衛隊東京地本 江東出張所が15〜32歳を対象に募集 体験喫食も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フネコ - Funeco</font>",
@@ -74,7 +74,7 @@
       "date": "2026-11-03 17:00",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（開催、募集、見学）を含むため",
-      "query": "東京地方協力本部"
+      "query": "東京地本 自衛隊"
     },
     {
       "title": "自衛官体験イベント2026 in ヨドバシカメラ吉祥寺 東京地方協力本部｜2026年11月7日(土)･8日(日) - 陸自調査団",
@@ -105,6 +105,16 @@
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
+    },
+    {
+      "title": "若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル - 朝雲デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5\" target=\"_blank\">若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝雲デジタル</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-11-26 17:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（募集、イベント、体験）を含むため",
+      "query": "自衛隊 東京 募集"
     },
     {
       "title": "海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金) - 陸自調査団",
@@ -154,6 +164,16 @@
       "date": "2026-12-07 00:03",
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（体験）を含むため",
+      "query": "東京地方協力本部"
+    },
+    {
+      "title": "総合政策学部准教授 籠谷公司が自衛隊東京地方協力本部長から感謝状を受贈 | - 中央大学",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORUNPOXBCS1pCTGNtU2lYYVlYc285MS03eHFCRjZLbEJ0SzM4MlpoTHZZMHFzaDJaWkVTcDhCNVpRdDlQQjAwVGVTZlJwRVZSYjlfZ1JrblBXdlZSSWdPRUl6MnNtemQyVWVpQ3FkdGxRbGFqY1AzenBVVkhULV9RNnJFakc?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxORUNPOXBCS1pCTGNtU2lYYVlYc285MS03eHFCRjZLbEJ0SzM4MlpoTHZZMHFzaDJaWkVTcDhCNVpRdDlQQjAwVGVTZlJwRVZSYjlfZ1JrblBXdlZSSWdPRUl6MnNtemQyVWVpQ3FkdGxRbGFqY1AzenBVVkhULV9RNnJFakc?oc=5\" target=\"_blank\">総合政策学部准教授 籠谷公司が自衛隊東京地方協力本部長から感謝状を受贈 |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央大学</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-12-07 17:27",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 13:04",
-  "summary": "直近90日間の公開情報から15件を抽出。肯定14件、中立1件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-30 11:20",
+  "summary": "直近90日間の公開情報から16件を抽出。肯定15件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -85,6 +85,16 @@
       "sentiment": "肯定",
       "sentiment_reason": "募集・イベント等の肯定語（協力）を含むため",
       "query": "東京地方協力本部"
+    },
+    {
+      "title": "若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル - 朝雲デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tQ29DNkhDT2RHM2tqRmlnR2NnZzZLQ0llMUotOGk3M3NEd1JPWkctRTluSFNoRXFSejFCMTYxNW1XZlFid0NTTy0tVXgyN2dMNXdBYw?oc=5\" target=\"_blank\">若者に自衛隊の魅力発信 渋谷募集案内所で体験型イベント | 朝雲デジタル</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝雲デジタル</font>",
+      "source": "GoogleニュースRSS",
+      "date": "2026-11-26 17:00",
+      "sentiment": "肯定",
+      "sentiment_reason": "募集・イベント等の肯定語（募集、イベント、体験）を含むため",
+      "query": "自衛隊 東京 募集"
     },
     {
       "title": "海上自衛隊 横須賀基地 潜水艦見学ツアー 立川出張所｜2027年1月15日(金) - 陸自調査団",

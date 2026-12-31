@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 11:20",
-  "summary": "直近90日間の公開情報から16件を抽出。肯定15件、中立1件、否定0件。判定理由を各記事に表示します。",
+  "updated": "2026-12-31 11:02",
+  "summary": "直近90日間の公開情報から15件を抽出。肯定14件、中立1件、否定0件。判定理由を各記事に表示します。",
   "keywords": [
     "font",
     "陸自調査団",
@@ -16,16 +16,6 @@
     "color"
   ],
   "items": [
-    {
-      "title": "自衛隊 ✕ 東京タワー コラボ広報イベント2026 東京地方協力本部｜2026年10月1日(木) - 陸自調査団",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemxYc0VqZFBfZURJVmhoSGhCeERQbm9WQzlEdEhhVHFScE5UWGVRdVV3clVvUWtMdmFyalR5dFZLR1JFSHJvdkQ2eExCUEotQzJGckVMTEVaQUJaWHJCUGdCem8wSWxhMDF5a20wRktONm95NEpZaGFod2tvdV9QdGVJQUR6eGxKY3hfWFZ3?oc=5",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOemxYc0VqZFBfZURJVmhoSGhCeERQbm9WQzlEdEhhVHFScE5UWGVRdVV3clVvUWtMdmFyalR5dFZLR1JFSHJvdkQ2eExCUEotQzJGckVMTEVaQUJaWHJCUGdCem8wSWxhMDF5a20wRktONm95NEpZaGFod2tvdV9QdGVJQUR6eGxKY3hfWFZ3?oc=5\" target=\"_blank\">自衛隊 ✕ 東京タワー コラボ広報イベント2026 東京地方協力本部｜2026年10月1日(木)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">陸自調査団</font>",
-      "source": "GoogleニュースRSS",
-      "date": "2026-10-01 16:00",
-      "sentiment": "肯定",
-      "sentiment_reason": "募集・イベント等の肯定語（イベント、協力）を含むため",
-      "query": "東京地方協力本部"
-    },
     {
       "title": "ネクタイの〝爆速〟結び方(自衛隊東京地方協力本部のX@tokyo_pcoより) - 「ネクタイも結び方忘れてない？」自衛隊公式が〝爆速〟の方法を披露 ⇒ 見てみると……「すげぇぇぇぇぇ！！」 - 写真・画像(1/1) - 西日本新聞me",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zTGI3QWtNejZ2aWJHczllV1ZRcW40TGdHb1kwNjduZ1NfeVdtb083bnNEb290bDZfXzgtNDRHek5KYVg2R1JOSjNoaU9CRFhmRHRNdG4wVQ?oc=5",
